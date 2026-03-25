@@ -13,7 +13,7 @@ package db.migration
     -- 1. CREATE ENUMS
             -- ============================================================================
 
-    CREATE TYPE user_role AS ENUM ('PATIENT', 'DOCTOR', 'ADMIN');
+CREATE TYPE user_role AS ENUM ('PATIENT', 'DOCTOR', 'ADMIN');
 CREATE TYPE doctor_status AS ENUM ('PENDING', 'APPROVED', 'REJECTED', 'SUSPENDED');
 CREATE TYPE appointment_status AS ENUM ('PENDING', 'CONFIRMED', 'COMPLETED', 'CANCELLED', 'NO_SHOW');
 CREATE TYPE payment_status AS ENUM ('PENDING', 'SUCCESS', 'FAILED', 'REFUNDED');

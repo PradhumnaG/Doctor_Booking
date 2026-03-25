@@ -14,7 +14,7 @@ spring:
     show-sql: false
     open-in-view: false
   datasource:
-    url: jdbc:postgresql://localhost:5432/healthcare
+    url: jdbc:postgresql://localhost:5432/healthcare?options=-c%20TimeZone=Asia/Kolkata
     username: postgres
     password: Divya@123
     driver-class-name: org.postgresql.Driver
